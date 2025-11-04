@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SignIn and SignUp page</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  
+  <div class="container">
+    <div class="contentWrapper">
+      <div class="signInContainer">
+        <h1>Sign in</h1>
+        <form class="form">
+          <input type="email" placeholder="Email" required />
+          <input type="password" placeholder="Password" required />
+          <a class="forgotPassword" href="#">Forgot Password?</a>
+          <button>Submit</button>
+          <p>
+            Don't have an account?
+            <a class="signup" href="#">Sign Up</a>
+          </p>
+        </form>
+      </div>
+      <div class="signUpContainer">
+        <h1>Sign up</h1>
+        <form class="form">
+          <input type="text" placeholder="User Name" required />
+          <input type="email" placeholder="Email" required />
+          <input type="password" placeholder="Password" required />
+          <button>Submit</button>
+          <p>
+            Already have an account?
+            <a class="signin" href="#">Sign in</a>
+          </p>
+        </form>
+      </div>
+    </div>
+  </div>
+  
+  <script src="script.js"></script>
+</body>
+</html>
