@@ -4,13 +4,9 @@ const signup = document.querySelector('.signup');
 const signin = document.querySelector('.signin');
 
 
-signup.addEventListener('click', () => {
-  contentWrapper.style.transform = 'rotate(180deg)';
-});
+signup.addEventListener('click', () => { contentWrapper.style.transform = 'rotate(180deg)' });
 
-signin.addEventListener('click', () => {
-  contentWrapper.style.transform = 'rotate(0deg)';
-});
+signin.addEventListener('click', () => { contentWrapper.style.transform = 'rotate(0deg)' });
 
 
 
