@@ -26,6 +26,17 @@ body
   overflow: hidden;
 }
 
+.background
+{
+  background: linear-gradient(135deg, rgba(168, 237, 233, 0.5), rgba(254, 214, 227, 0.5));
+  position: absolute;
+  z-index: -1;
+  top: -100px;
+  right: -100px;
+  bottom: -100px;
+  left: -100px;
+}
+
 .contentWrapper
 {
   transition: all 500ms;
@@ -62,6 +73,12 @@ body
   margin: 10px 0 0;
   color: rgb(22, 22, 22);
   background-color: rgba(248, 248, 248, 0.582);
+  transition: all 300ms;
+}
+
+.form > input:focus
+{
+  transform: scale(1.03);
 }
 
 a
@@ -96,6 +113,20 @@ button:hover
   transform: scale(1.02);
 }
 
+
+.circle {
+  width: 60px;
+  height: 60px;
+  background-color: rgba(255, 255, 255, 0.2);
+  border-radius: 10px;
+  position: fixed; /* Changed from absolute to fixed for viewport movement */
+  top: 50px;
+  left: 50px;
+  backdrop-filter: blur(5px);
+  transition: all 0.3s ease;
+  z-index: -1;
+  pointer-events: none; /* Makes it non-interactive */
+}
 
 @media screen and (max-width: 500px)
 {
